@@ -4,16 +4,17 @@
 
 | Router | Interfície | Adreça | Xarxa |
 |---|---|---|---|
-| mikrotik0 | ether2 | 10.20.0.225/30 | enllaç r0-r1 |
+| mikrotik0 | ether2 | 10.20.0.225/30 | enllaç rt0_1 |
 | mikrotik0 | ether3 | 10.20.0.193/27 | DMZ |
-| mikrotik1 | ether2 | 10.20.0.226/30 | enllaç r0-r1 |
-| mikrotik1 | ether3 | 10.20.0.229/30 | enllaç r1-r2 |
+| mikrotik0 | ether4 | 10.20.0.129/26 | privada |
+| mikrotik1 | ether2 | 10.20.0.226/30 | enllaç rt0_1 |
+| mikrotik1 | ether3 | 10.20.0.229/30 | enllaç rt1_2 |
 | mikrotik1 | ether4 | 10.20.0.1/25 | planta baixa general |
-| mikrotik2 | ether2 | 10.20.0.230/30 | enllaç r1-r2 |
-| mikrotik2 | ether3 | 10.20.0.233/30 | enllaç r2-r3 |
+| mikrotik2 | ether2 | 10.20.0.230/30 | enllaç rt1_2 |
+| mikrotik2 | ether3 | 10.20.0.233/30 | enllaç rt2_3 |
 | mikrotik2 | ether4 | 10.20.1.1/24 | planta 1 |
 | mikrotik2 | ether5 | 10.20.2.1/24 | planta 2 |
-| mikrotik3 | ether2 | 10.20.0.234/30 | enllaç r2-r3 |
+| mikrotik3 | ether2 | 10.20.0.234/30 | enllaç rt2_3 |
 | mikrotik3 | ether3 | 10.20.3.1/25 | planta 3 |
 | mikrotik3 | ether4 | 10.20.3.129/25 | planta 3 direcció (aïllada) |
 
