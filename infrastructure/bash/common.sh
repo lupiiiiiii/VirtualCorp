@@ -18,6 +18,17 @@ URL="${ROUTEROS_URL:-https://download.mikrotik.com/routeros/${ROUTEROS_VERSION}/
 ROUTER_MEMORY=256
 ROUTER_CPU=1
 
+# --- Activitat 2: ISOs amb versions fixes ---
+ISO_DIR="${ISO_DIR:-${PROJECT_ROOT}/artifacts/images/iso}"
+DEBIAN_VERSION="${DEBIAN_VERSION:-13.7.0}"
+DEBIAN_ISO_FILENAME="${DEBIAN_ISO_FILENAME:-debian-${DEBIAN_VERSION}-amd64-netinst.iso}"
+DEBIAN_ISO_URL="${DEBIAN_ISO_URL:-https://cdimage.debian.org/cdimage/archive/${DEBIAN_VERSION}/amd64/iso-cd/${DEBIAN_ISO_FILENAME}}"
+DEBIAN_SUMS_URL="${DEBIAN_SUMS_URL:-https://cdimage.debian.org/cdimage/archive/${DEBIAN_VERSION}/amd64/iso-cd/SHA256SUMS}"
+PROXMOX_VERSION="${PROXMOX_VERSION:-9.2-1}"
+PROXMOX_ISO_FILENAME="${PROXMOX_ISO_FILENAME:-proxmox-ve_${PROXMOX_VERSION}.iso}"
+PROXMOX_ISO_URL="${PROXMOX_ISO_URL:-https://download.proxmox.com/iso/${PROXMOX_ISO_FILENAME}}"
+PROXMOX_SUMS_URL="${PROXMOX_SUMS_URL:-https://download.proxmox.com/iso/SHA256SUMS}"
+
 COMMON_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 PROJECT_ROOT="${PROJECT_ROOT:-$(cd "$COMMON_DIR/../.." && pwd)}"
 ARTIFACTS_DIR="${ARTIFACTS_DIR:-${PROJECT_ROOT}/artifacts/images/chr}"

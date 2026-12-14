@@ -11,7 +11,7 @@ export VBOX_ROOT_GROUP VM_ROUTERS_GROUP VM_TEMPLATES_GROUP VBOXMANAGE_BIN
 BASH_DIR := $(PROJECT_ROOT)/infrastructure/bash
 BOOTSTRAP_DIR := $(PROJECT_ROOT)/automation/scripts/bootstrap
 
-.PHONY: help deploy-routers delete-routers reset-routers reset_routers ssh-keys routeros-box
+.PHONY: help download-isos deploy-routers delete-routers reset-routers reset_routers ssh-keys routeros-box
 
 help:
 	@printf '%s\n' \
@@ -40,3 +40,8 @@ ssh-keys:
 
 routeros-box:
 	"$(BOOTSTRAP_DIR)/create_mikrotik_box.sh"
+export ISO_DIR DEBIAN_VERSION DEBIAN_ISO_FILENAME DEBIAN_ISO_URL DEBIAN_SUMS_URL
+export PROXMOX_VERSION PROXMOX_ISO_FILENAME PROXMOX_ISO_URL PROXMOX_SUMS_URL
+
+download-isos:
+	"$(BASH_DIR)/download_isos.sh"
